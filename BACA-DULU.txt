@@ -1,0 +1,18 @@
+Ryuuse. paket offline
+
+Isi: index.html, sw.js, manifest.webmanifest, 4 file ikon.
+Semua file harus ditaruh di folder yang sama (jangan dipisah).
+
+Cara pasang di GitHub Pages:
+1. Buat repo baru di GitHub (public), misalnya "ryuuse".
+2. Upload semua file ini ke repo (Add file > Upload files), lalu Commit.
+3. Settings > Pages > Source: Deploy from a branch > branch main, folder / (root) > Save.
+4. Tunggu 1-2 menit, buka https://NAMAKAMU.github.io/ryuuse/ di HP saat online.
+5. Buka sekali sampai selesai dimuat, lalu pasang ke layar utama:
+   - Android: menu Chrome > Pasang aplikasi.
+   - iPhone: Safari > Bagikan > Tambah ke Layar Utama.
+6. Setelah itu app bisa dibuka tanpa internet.
+
+Service worker hanya jalan lewat https (GitHub Pages, Netlify, Cloudflare Pages, dll), tidak jalan kalau file dibuka langsung dari penyimpanan HP.
+
+Kalau nanti kamu mengubah index.html, ganti angka versi di sw.js (ryuuse-v1 jadi ryuuse-v2), supaya HP mengambil versi baru.
