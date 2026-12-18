@@ -7,8 +7,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#d8a0d3" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1a1020" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" id="tc" content="#d8a0d3">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Rainvest.">
@@ -85,11 +84,11 @@ em{display:block;font-style:normal;font-weight:700;font-size:11px;line-height:1.
 .ic{display:block;object-fit:contain;flex:none}.em .ic{width:26px;height:26px}.cat .ic{width:30px;height:30px}.dock .ic{width:26px;height:26px}.pad .ic{width:24px;height:24px;margin:auto}
 .ntx{width:100%;margin:10px 0}
 
-:root{--page:#fbeef5;--ink:#4a2547;--paper:#fffaf6;--pink:#e8559a;--pt:#e8559a;--pd:#b83a77;--lime:#b9d95c;--butter:#f8ebaa;--sage:#c9d8a4;--ln:#fff;--sh:rgba(90,50,80,.2);--neg:#d62f6b;--pos:#3f8a1e;--art:#fdf6e3;--art2:#f1d7e4;--ai:#2f2528;--al:#2f2528;--cell:rgba(255,255,255,.35);--th:#fbe3ee;--tab:#fff6c9;--xb:#f7d3e6;--xi:#4a2547;--pill:#fbe6ef;--pilli:#8aa84a;--yg:#fff;--ygb:#d4789b;--tlb:#d9a0b8;--tp:#f6c4d7;--ty:#fbeaaa;--tg:#d3e3ac;--tem:#fff;--stk:#fff;--nn:#86a443;--now:rgba(120,205,200,.35);--hd1:#d8a0d3;--hd2:#e8bde2;--logo:#4a2547;--wood:none;color-scheme:light}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--page:#1a1020;--ink:#f4e6f0;--paper:#2a1a31;--pink:#e8559a;--pt:#ff86bb;--pd:#9c2f68;--lime:#b9d95c;--butter:#4a3b2e;--sage:#2f3b2c;--ln:#3f2b49;--sh:rgba(0,0,0,.5);--neg:#ff7d9f;--pos:#9fe06a;--art:#2d1c35;--art2:#331f3b;--ai:#f4e6f0;--al:rgba(244,230,240,.4);--cell:rgba(255,255,255,.04);--th:#44294d;--tab:#3a2543;--xb:#44294d;--xi:#f4e6f0;--pill:#3a2543;--pilli:#c3e47a;--yg:#2a1a31;--ygb:#8d4a70;--tlb:#5a3a68;--tp:#5a2d48;--ty:#5a4a2a;--tg:#3a4a2c;--tem:#1a1020;--stk:#2a1a31;--nn:#c3e47a;--now:rgba(120,205,200,.22);--hd1:#5a3366;--hd2:#4b2a57;--logo:#f9e3f1;--wood:brightness(.7) saturate(.9);color-scheme:dark}}
-:root[data-theme=dark]{--page:#1a1020;--ink:#f4e6f0;--paper:#2a1a31;--pink:#e8559a;--pt:#ff86bb;--pd:#9c2f68;--lime:#b9d95c;--butter:#4a3b2e;--sage:#2f3b2c;--ln:#3f2b49;--sh:rgba(0,0,0,.5);--neg:#ff7d9f;--pos:#9fe06a;--art:#2d1c35;--art2:#331f3b;--ai:#f4e6f0;--al:rgba(244,230,240,.4);--cell:rgba(255,255,255,.04);--th:#44294d;--tab:#3a2543;--xb:#44294d;--xi:#f4e6f0;--pill:#3a2543;--pilli:#c3e47a;--yg:#2a1a31;--ygb:#8d4a70;--tlb:#5a3a68;--tp:#5a2d48;--ty:#5a4a2a;--tg:#3a4a2c;--tem:#1a1020;--stk:#2a1a31;--nn:#c3e47a;--now:rgba(120,205,200,.22);--hd1:#5a3366;--hd2:#4b2a57;--logo:#f9e3f1;--wood:brightness(.7) saturate(.9);color-scheme:dark}
+:root{--page:#fbeef5;--ink:#4a2547;--paper:#fffaf6;--pink:#e8559a;--pt:#e8559a;--pd:#b83a77;--lime:#b9d95c;--butter:#f8ebaa;--sage:#c9d8a4;--ln:#fff;--sh:rgba(90,50,80,.2);--neg:#d62f6b;--pos:#3f8a1e;--art:#fdf6e3;--art2:#f1d7e4;--ai:#2f2528;--al:#2f2528;--cell:rgba(255,255,255,.35);--th:#fbe3ee;--tab:#fff6c9;--xb:#f7d3e6;--xi:#4a2547;--pill:#fbe6ef;--pilli:#8aa84a;--yg:#fff;--ygb:#d4789b;--tlb:#d9a0b8;--tp:#f6c4d7;--ty:#fbeaaa;--tg:#d3e3ac;--tem:#fff;--stk:#fff;--nn:#86a443;--now:rgba(120,205,200,.35);--hd1:#d8a0d3;--hd2:#e8bde2;--logo:#4a2547;--wood:none;--bar:#d8a0d3;color-scheme:light}
+:root[data-theme=dark]{--page:#1a1020;--ink:#f4e6f0;--paper:#2a1a31;--pink:#e8559a;--pt:#ff86bb;--pd:#9c2f68;--lime:#b9d95c;--butter:#4a3b2e;--sage:#2f3b2c;--ln:#3f2b49;--sh:rgba(0,0,0,.5);--neg:#ff7d9f;--pos:#9fe06a;--art:#2d1c35;--art2:#331f3b;--ai:#f4e6f0;--al:rgba(244,230,240,.4);--cell:rgba(255,255,255,.04);--th:#44294d;--tab:#3a2543;--xb:#44294d;--xi:#f4e6f0;--pill:#3a2543;--pilli:#c3e47a;--yg:#2a1a31;--ygb:#8d4a70;--tlb:#5a3a68;--tp:#5a2d48;--ty:#5a4a2a;--tg:#3a4a2c;--tem:#1a1020;--stk:#2a1a31;--nn:#c3e47a;--now:rgba(120,205,200,.22);--hd1:#3a3a3f;--hd2:#2f2f34;--bar:#1b1b1d;--logo:#f9e3f1;--wood:brightness(.7) saturate(.9);color-scheme:dark}
 *,*::before,*::after{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html{background:var(--page)}
+body::before{content:"";position:fixed;z-index:70;left:0;right:0;top:0;height:env(safe-area-inset-top,0px);background:var(--bar);pointer-events:none}
 body{margin:0;background:var(--page);color:var(--ink);font-synthesis:none;font:500 15px/1.45 var(--fb);padding-top:env(safe-area-inset-top,0px)}
 button,input{font-family:inherit;color:inherit}
 button{cursor:pointer;border:0;background:none;padding:0}
@@ -355,8 +354,9 @@ function build(){
   $('#pad').innerHTML=['1','2','3','4','5','6','7','8','9','000','0','b'].map(function(k){return '<button data-k="'+k+'"'+(k==='b'?' aria-label="Hapus angka"':'')+'>'+(k==='b'?ic('key-hapus'):k)+'</button>'}).join('');
   $('#qk').innerHTML=[5000,10000,20000,50000].map(function(v){return '<button data-q="'+v+'">+'+sh(v)+'</button>'}).join('');
 }
-function theme(v){document.documentElement.dataset.theme=v;try{localStorage.setItem(KT,v)}catch(e){}}
-try{var th=localStorage.getItem(KT);if(th)document.documentElement.dataset.theme=th}catch(e){}
+function tc(v){var m=document.getElementById('tc');if(m)m.content=v==='dark'?'#1b1b1d':'#d8a0d3'}
+function theme(v){document.documentElement.dataset.theme=v;tc(v);try{localStorage.setItem(KT,v)}catch(e){}}
+try{var th=localStorage.getItem(KT);if(th){document.documentElement.dataset.theme=th;tc(th)}}catch(e){}
 
 document.addEventListener('error',function(e){if(e.target.tagName==='IMG')e.target.style.visibility='hidden'},true);
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!$('#sheet').hidden)closeS()});
@@ -365,7 +365,7 @@ document.addEventListener('click',function(e){
   var b=e.target.closest('button');if(!b)return;var D=b.dataset,a=S.a;
   if(D.v){S.v=D.v;S.del=null;views();scrollTo(0,0)}
   else if('open' in D)openS('out');
-  else if('th' in D){var dk=document.documentElement.dataset.theme==='dark'||(!document.documentElement.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches);theme(dk?'light':'dark')}
+  else if('th' in D){theme(document.documentElement.dataset.theme==='dark'?'light':'dark')}
   else if(D.k){if(D.k==='b')a.d=a.d.slice(0,-1);else a.d=(a.d+D.k).replace(/^0+/,'').slice(0,10);buzz();$('#ad').textContent=a.d?nf(+a.d):'0'}
   else if(D.q){a.d=String(Math.min(9999999999,(+a.d||0)+ +D.q));buzz();$('#ad').textContent=nf(+a.d)}
   else if(D.m){a.m=D.m;a.c=null;sheet()}
