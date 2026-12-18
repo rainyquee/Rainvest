@@ -1,5 +1,5 @@
 // Naikkan angka versi ini setiap kali index.html diubah, supaya HP mengambil file baru.
-const CACHE = 'ryuuse-v1';
+const CACHE = 'ryuuse-v6';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
@@ -19,9 +19,13 @@ self.addEventListener('fetch', (e) => {
   e.respondWith(
     caches.match(e.request, { ignoreSearch: true }).then((hit) => {
       if (hit) return hit;
-      return fetch(e.request).catch(() =>
-        e.request.mode === 'navigate' ? caches.match('./index.html') : Response.error()
-      );
+      return fetch(e.request).then((res) => {
+        if (res && res.ok && new URL(e.request.url).origin === location.origin) {
+          const cp = res.clone();
+          caches.open(CACHE).then((c) => c.put(e.request, cp));
+        }
+        return res;
+      }).catch(() => e.request.mode === 'navigate' ? caches.match('./index.html') : Response.error());
     })
   );
 });
