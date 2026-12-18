@@ -1,7 +1,7 @@
 {
-  "name": "Ryuuse.",
-  "short_name": "Ryuuse.",
-  "description": "Pencatat pemasukan dan pengeluaran harian dengan budget, rekap per jam, hari, bulan, dan tahun.",
+  "name": "Rainvest.",
+  "short_name": "Rainvest.",
+  "description": "Pencatat uang harian: lihat sisa uangmu, catat pemasukan dan pengeluaran, rekap per jam, hari, bulan, dan tahun.",
   "lang": "id",
   "start_url": "./",
   "scope": "./",
